@@ -36,7 +36,10 @@ export const HistoricalLowResponseSchema = z.object({
 });
 
 export async function getGamePricesApi(gameId: string, region: string = 'us') {
-  const data = await fetchFromApi<any>('/v1/prices/by-steam-app-id/', { ids: gameId, region });
+  const data = await fetchFromApi<any>('/v1/prices/by-steam-app-id/', {
+    ids: gameId,
+    region: region.toLowerCase(),
+  });
   if (!data?.success || !data?.data?.[gameId]) return { gameId, deals: [] };
 
   const prices = data.data[gameId].prices;

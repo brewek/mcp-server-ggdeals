@@ -1,3 +1,10 @@
+## [1.0.8](https://github.com/brewek/mcp-server-ggdeals/compare/v1.0.7...v1.0.8) (2026-06-14)
+
+
+### Bug Fixes
+
+* lowercase region in API requests ([bbf7b5b](https://github.com/brewek/mcp-server-ggdeals/commit/bbf7b5ba595544c30dfdb70d6771ee07f3fc268c))
+
 ## [1.0.7](https://github.com/brewek/mcp-server-ggdeals/compare/v1.0.6...v1.0.7) (2026-06-13)
 
 
